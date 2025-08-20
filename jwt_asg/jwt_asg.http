@@ -1,0 +1,6 @@
+@jwt_asg_HostAddress = http://localhost:5050
+
+GET {{jwt_asg_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
